@@ -1,0 +1,27 @@
+# ────────────────────────────────────
+# 불장단타왕 커뮤니티 봇 의존성
+# ────────────────────────────────────
+# 설치:
+#   pip3 install -r requirements.txt
+# 또는 (Mac/Linux 시스템 보호 우회):
+#   pip3 install -r requirements.txt --break-system-packages
+# ────────────────────────────────────
+
+# 텔레그램 봇 프레임워크 (JobQueue 포함 - 자동 보고서 스케줄링용)
+python-telegram-bot[job-queue]>=21.0
+
+# OKX API 호출용
+requests>=2.31.0
+
+# Google Sheets API
+gspread>=6.0.0
+google-auth>=2.28.0
+
+# Gemini AI
+google-genai>=0.3.0
+
+# 환경 변수 관리 (.env 파일 로드)
+python-dotenv>=1.0.0
+
+# 웹훅 서버 (트레이딩뷰 → 텔레그램 알림용)
+flask>=3.0.0
